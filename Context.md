@@ -1,5 +1,5 @@
 ### What is Context?
-Context is related to objects. It refers to the object to which a function belongs. When you use the JavaScript “this” keyword, it refers to the object to which function belongs.
+Context is related to objects. It refers to the object to which a function belongs. When you use the JavaScript “this” keyword, it refers to the object to which function belongs or piece of code which is being executed at the moment.
 
 There are 2 fases
 * Creation Phase
