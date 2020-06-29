@@ -31,5 +31,5 @@ console.log(bar); // 'bar'
 ## Sources
 * Garcia, T. R. (2018, September 4). A brief review of Scoping and Hoisting in JavaScript. Retrieved June 26, 2020, from https://www.freecodecamp.org/news/a-brief-review-of-scoping-and-hoisting-in-javascript-e74c38283b65/
 
-Wabirached. (unknown). Understanding Hoisting in JavaScript. Retrieved June 26, 2020, from
+* Wabirached. (unknown). Understanding Hoisting in JavaScript. Retrieved June 26, 2020, from
 https://www.codingame.com/playgrounds/7974/understanding-hoisting-in-javascript
