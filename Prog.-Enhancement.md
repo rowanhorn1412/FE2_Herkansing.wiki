@@ -82,4 +82,5 @@ form.addEventListener('keydown', function() {
 
 link: https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/
 
+### Sources
 Dubey, P. (2018, November 7). What is Progressive Enhancement, and why it matters. Retrieved June 11, 2020, from https://www.freecodecamp.org/news/what-is-progressive-enhancement-and-why-it-matters-e80c7aaf834a/
