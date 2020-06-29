@@ -30,4 +30,6 @@ console.log('Closure exist!')
 
 
 ### Sources
-* Elliot, E. (Jan 8, 2016) Master the JavaScript Interview: What is a Closure? Retrieved on 26 June, 2020 from https://medium.com/javascript-scene/master-the-javascript-interview-what-is-a-closure-b2f0d2152b36
+* Elliot, E. (Jan 8, 2016) Master the JavaScript Interview: What is a Closure? Retrieved on 26 June, 2020, from https://medium.com/javascript-scene/master-the-javascript-interview-what-is-a-closure-b2f0d2152b36
+
+* DamCosset (nvt) Explaining Closures. Retrieved on 28 June, 2020, from https://www.codingame.com/playgrounds/5339/explaining-closures
